@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Validation</title>
+</head>
+<body>
+  <!-- method and action: valid data is sent as a POST request to submit.php -->
+  <form method="post" action="submit.php">
+
+    <!-- required: empty field shows "Please fill out this field" -->
+    <p><input type="text" name="fullname" placeholder="Full name" aria-label="Full name" required></p>
+
+    <!-- type="email": "abc" shows "Please include an '@' in the email address" -->
+    <p><input type="email" name="email" placeholder="you@college.edu" aria-label="Email" required></p>
+
+    <!-- pattern: exactly 10 digits; title is the message shown on mismatch -->
+    <p><input type="text" name="mobile" placeholder="10-digit mobile" aria-label="Mobile number"
+              pattern="[0-9]{10}" title="Enter exactly 10 digits" required></p>
+
+    <!-- minlength: password needs at least 6 characters -->
+    <p><input type="password" name="password" placeholder="Min 6 characters" aria-label="Password"
+              minlength="6" required></p>
+
+    <!-- min and max: age 35 shows "Value must be less than or equal to 30" -->
+    <p><input type="number" name="age" placeholder="Age (17-30)" aria-label="Age"
+              min="17" max="30" required></p>
+
+    <p><button type="submit">Register</button></p>
+  </form>
+</body>
+</html>

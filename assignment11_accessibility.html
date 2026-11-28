@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">  <!-- language declared for screen readers -->
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Page</title>
+</head>
+<body>
+  <!-- Skip link: lets keyboard users jump straight to the main content -->
+  <a href="#main">Skip to main content</a>
+
+  <nav aria-label="Main navigation">
+    <a href="#">Home</a>
+    <a href="#">Help</a>
+  </nav>
+
+  <main id="main">
+    <h1>Accessible Page</h1>
+
+    <!-- alt text describes the image; aria-label names the icon-only button -->
+    <img src="banner.jpg" alt="College banner" width="275" height="22">
+    <button type="button" aria-label="Close">X</button>
+
+    <p>
+      <label for="search">Search:</label>
+      <input type="text" id="search" name="search">
+    </p>
+  </main>
+</body>
+</html>
